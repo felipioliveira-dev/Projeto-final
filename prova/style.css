@@ -1,0 +1,151 @@
+/* CONFIGURAÇÃO GLOBAL E CORREÇÃO DE LEITURA */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212; 
+    color: #ffffff; 
+    scroll-behavior: smooth;
+}
+
+.text-light-gray {
+    color: #f1f1f1 !important;
+    line-height: 1.6;
+}
+
+.text-light-muted {
+    color: #cccccc !important;
+}
+
+.bg-dark-smooth {
+    background-color: #1c1c1c; 
+}
+
+/* MENU / NAVBAR */
+nav {
+    background-color: #1f1f1f !important;
+    border-bottom: 2px solid #ff9800;
+}
+
+nav .navbar-brand {
+    color: #ff9800 !important;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+nav .nav-link {
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+nav .nav-link:hover {
+    color: #ff9800 !important;
+}
+
+/* HERO APRESENTAÇÃO */
+.hero {
+    height: 65vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url("https://images.unsplash.com/photo-1550547660-d9450f859349") center/cover no-repeat;
+}
+
+.overlay {
+    background: rgba(20, 20, 20, 0.85);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #333;
+}
+
+/* CARDS DE PRODUTOS */
+.burger-card {
+    background: #252525 !important; 
+    border: 2px solid #333 !important;
+    border-radius: 16px !important;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.burger-card:hover {
+    transform: translateY(-10px);
+    border-color: #ff9800 !important;
+}
+
+.burger-card img {
+    height: 240px;
+    object-fit: cover;
+}
+
+.border-warning-highlight {
+    border: 3px solid #ff9800;
+    padding: 5px;
+}
+
+/* PORTFÓLIO DE EVENTOS */
+.event-card {
+    transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+    transform: scale(1.02);
+}
+
+.event-img {
+    width: 100%;
+    max-width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+@media (max-width: 991px) {
+    .event-img {
+        max-width: 100%;
+        height: 220px;
+    }
+}
+
+/* BARRA DE DESTAQUE / PROMOÇÃO */
+.promo {
+    background-color: #ff9800;
+    color: #121212 !important; 
+    font-weight: 700;
+}
+
+/* INPUTS DO FORMULÁRIO */
+.custom-input {
+    background-color: #2e2e2e !important;
+    border: 2px solid #555 !important;
+    padding: 12px !important;
+    font-size: 1rem !important;
+    color: #ffffff !important; 
+}
+
+.custom-input:focus {
+    border-color: #ff9800 !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 152, 0, 0.25) !important;
+    color: #ffffff !important;
+}
+
+.custom-input::placeholder {
+    color: #bbbbbb !important; 
+}
+
+/* CORREÇÃO DO CARD DE ENDEREÇO (TEXTO TOTALMENTE ESCURO SOBRE FUNDO AMARELO) */
+.card-endereco {
+    background-color: #ff9800 !important;
+    color: #121212 !important; 
+}
+
+.card-endereco h4, 
+.card-endereco p, 
+.card-endereco h5 {
+    color: #121212 !important; /* Força cor escura para contraste ideal */
+}
+
+/* TEXTO ESCURO NO BOTÃO DE FILTRO ATIVO */
+.filter-btn.active {
+    color: #121212 !important;
+}
+
+/* FOOTER */
+footer {
+    background-color: #0b0b0b !important;
+}

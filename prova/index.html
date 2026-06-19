@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMO Hamburgueria - Conheça Nosso Sabor</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand mb-0" href="#">🍔 DMO Hamburgueria</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav gap-2">
+                <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Quem Somos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#famosos">Mais Vendidos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#eventos">Nossos Eventos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Fale Conosco</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero d-flex align-items-center justify-content-center">
+    <div class="overlay text-center m-3">
+        <h1 class="display-3 fw-bold text-warning">Hambúrguer Artesanal 🔥</h1>
+        <p class="lead text-white fs-4">Descubra o verdadeiro sabor da carne grelhada na brasa</p>
+        <a href="#sobre" class="btn btn-warning btn-lg fw-bold px-4 py-3 mt-2 text-dark">Conhecer a DMO</a>
+    </div>
+</section>
+
+<section id="sobre" class="container py-5">
+    <div class="row align-items-center g-5">
+        <div class="col-md-6 text-center">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="img-fluid rounded-4 shadow-lg border-warning-highlight" alt="Nossa Hamburgueria">
+        </div>
+        <div class="col-md-6">
+            <h2 class="fw-bold text-warning mb-3 display-5">Prazer, somos a DMO!</h2>
+            <p class="fs-5 text-light-gray">Na DMO Hamburgueria, transformar ingredientes simples na melhor experiência da sua vida é a nossa missão diária. Nossos blends são preparados com cortes selecionados de carne fresca, moídos todos os dias e grelhados na temperatura perfeita.</p>
+            <p class="fs-5 text-light-gray">Combinamos queijos derretidos, pães artesanais selados na manteiga e molhos secretos criados pelo nosso chef. Venha nos visitar ou veja as nossas opções abaixo!</p>
+        </div>
+    </div>
+</section>
+
+<section id="famosos" class="bg-dark-smooth py-5">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-warning display-5 mb-2">Nossos Campeões de Vendas</h2>
+            <p class="text-light-muted fs-5">Os hambúrgueres mais pedidos e amados pelos nossos clientes</p>
+        </div>
+        
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100 burger-card">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="card-img-top" alt="Cheeseburguer">
+                        <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-3 fw-bold fs-6">O Clássico</span>
+                    </div>
+                    <div class="card-body p-4 text-center">
+                        <h3 class="card-title fw-bold text-white mb-2">Cheeseburguer Tradicional</h3>
+                        <p class="card-text text-light-gray">Blend artesanal de 150g, muito queijo prato derretido, maionese da casa e pão brioche macio.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 burger-card">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" class="card-img-top" alt="Picanha Burger">
+                        <span class="badge bg-danger text-white position-absolute top-0 end-0 m-3 fw-bold fs-6">Premium</span>
+                    </div>
+                    <div class="card-body p-4 text-center">
+                        <h3 class="card-title fw-bold text-white mb-2">Picanha Burger</h3>
+                        <p class="card-text text-light-gray">Nobre blend de picanha 180g, queijo cheddar maçaricado, cebola caramelizada artesanal e molho barbecue.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card h-100 burger-card">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d" class="card-img-top" alt="Frango Grelhado">
+                        <span class="badge bg-success text-white position-absolute top-0 end-0 m-3 fw-bold fs-6">Leve</span>
+                    </div>
+                    <div class="card-body p-4 text-center">
+                        <h3 class="card-title fw-bold text-white mb-2">Frango Grelhado Fit</h3>
+                        <p class="card-text text-light-gray">Filé de frango grelhado marinado em ervas finas, queijo branco, alface americana fresca, tomate e molho leve de iogurte.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="eventos" class="container py-5">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold text-warning display-5 mb-2">Portfólio de Eventos</h2>
+        <p class="text-light-muted fs-5">Filtre e veja os eventos gastronômicos que participamos</p>
+    </div>
+
+    <div class="d-flex justify-content-center gap-3 mb-5 flex-wrap">
+        <button id="btn-todos" class="btn btn-warning fw-bold text-dark filter-btn active">Ver Todos</button>
+        <button id="btn-churrasco" class="btn btn-outline-warning fw-bold filter-btn">Festivais de Churrasco</button>
+        <button id="btn-gastronomico" class="btn btn-outline-warning fw-bold filter-btn">Circuitos Gastronômicos</button>
+    </div>
+
+    <div class="row g-4" id="listaEventos">
+        <div class="col-md-6 item-evento" data-categoria="churrasco">
+            <div class="event-card d-flex flex-column flex-lg-row rounded-4 overflow-hidden bg-dark-smooth border border-secondary">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" alt="Festival de Churrasco" class="event-img">
+                <div class="p-4 d-flex flex-column justify-content-center">
+                    <span class="text-warning fw-bold small text-uppercase mb-1">🔥 Churrasco Raiz</span>
+                    <h4 class="text-white fw-bold mb-2">Festival Brasa & Churrasco</h4>
+                    <p class="text-light-gray m-0 small">Preparamos os nossos blends diretamente em pit smokers e grelhas de fogo de chão, apresentando técnicas de defumação exclusivas para os amantes de carne.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 item-evento" data-categoria="gastronomico">
+            <div class="event-card d-flex flex-column flex-lg-row rounded-4 overflow-hidden bg-dark-smooth border border-secondary">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="Circuito Gastronômico" class="event-img">
+                <div class="p-4 d-flex flex-column justify-content-center">
+                    <span class="text-info fw-bold small text-uppercase mb-1">🏆 Alta Gastronomia</span>
+                    <h4 class="text-white fw-bold mb-2">Circuito Cultural de Burgers</h4>
+                    <p class="text-light-gray m-0 small">Um encontro dos maiores nomes da culinária urbana. A DMO participa trazendo receitas sazonais que desafiam o paladar tradicional de forma sofisticada.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="promo py-4 text-center">
+    <div class="container">
+        <h4 class="fw-bold m-0 fs-3">✨ Visite-nos Hoje: Na compra de qualquer Burger você ganha 🥤 Batata Frita + Refrigerante Caçulinha!</h4>
+    </div>
+</section>
+
+<section id="contato" class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-warning display-5 mb-2">Onde Nos Encontrar</h2>
+        <p class="text-light-muted fs-5">Mande uma mensagem ou venha nos fazer uma visita</p>
+    </div>
+    
+    <div class="row justify-content-center g-4">
+        <div class="col-md-6">
+            <div class="p-4 rounded-4 bg-dark-smooth border border-secondary">
+                <form id="formContato">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label text-white fw-bold">Seu Nome</label>
+                        <input type="text" class="form-control custom-input text-white" id="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label text-white fw-bold">E-mail de Contato</label>
+                        <input type="email" class="form-control custom-input text-white" id="email" placeholder="nome@exemplo.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label text-white fw-bold">Sua Mensagem</label>
+                        <textarea class="form-control custom-input text-white" id="mensagem" rows="4" placeholder="Como podemos ajudar você?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-warning w-100 fw-bold text-dark py-2 fs-5">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="col-md-4 d-flex flex-column justify-content-center align-items-center text-center gap-3">
+            <div class="p-4 rounded-4 bg-warning card-endereco w-100 shadow">
+                <h4 class="fw-bold mb-3">📍 Nosso Endereço</h4>
+                <p class="fs-6 m-0 fw-bold">Quadra ARSE 21 (204 Sul), Alamedas Gastronômicas</p>
+                <p class="fs-6 mb-3 fw-bold">Plano Diretor Sul — Palmas - TO</p>
+                <h5 class="fw-bold mb-1">Horário de Atendimento</h5>
+                <p class="m-0 fw-semibold">Terça a Domingo: 18h às 23h30</p>
+            </div>
+            <div class="p-3 w-100 text-white">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" width="30" class="mb-2" alt="Instagram">
+                <h5 class="m-0 text-warning fw-bold">@DMO_Hamburgueria</h5>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="py-4 text-center border-top border-secondary bg-black">
+    <div class="container">
+        <p class="m-0 fs-6 text-light-muted">Nome: Felipi Martins de Oliveira | Turma: 20261.2.035.409.1N-27116</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
